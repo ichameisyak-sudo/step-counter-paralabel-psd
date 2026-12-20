@@ -42,8 +42,6 @@ Struktur folder yang diharapkan di dalam `Data.zip`:
 └── ...
 ```
 
-Data tidak disertakan di repositori ini. Siapkan sendiri `Data.zip`.
-
 ## Metode
 
 ### Pipeline penghitung langkah
